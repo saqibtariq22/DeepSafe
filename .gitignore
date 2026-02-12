@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+db.sqlite3
+*.sqlite3
+
+# Model weights (too large for GitHub)
+models/weights/
+*.pth
+*.h5
+*.pt
+*.onnx
+
+# Video files
+videoFile/
+*.mp4
+*.avi
+*.mkv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+
+# Media uploads
+media/
