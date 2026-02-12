@@ -16,23 +16,6 @@ env/
 .env
 .env.local
 
-# Database
-db.sqlite3
-*.sqlite3
-
-# Model weights (too large for GitHub)
-models/weights/
-*.pth
-*.h5
-*.pt
-*.onnx
-
-# Video files
-videoFile/
-*.mp4
-*.avi
-*.mkv
-
 # OS files
 .DS_Store
 Thumbs.db
@@ -48,6 +31,3 @@ node_modules/
 
 # Logs
 *.log
-
-# Media uploads
-media/
